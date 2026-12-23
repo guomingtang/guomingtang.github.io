@@ -15,6 +15,8 @@ meta-description: Professional service by Guoming Tang, including organizing com
 
 **Technical Committee Members**
 
+- ACM International Conference on Future and Sustainable Energy Systems (e-Energy), 2027
+- IEEE International Conference on Distributed Computing Systems (ICDCS), 2027
 - IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA), 2024
 - IEEE/ACM International Symposium on Quality of Service (IWQoS), 2024, 2025
 - International Conference on Communications (ICC), 2024

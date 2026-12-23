@@ -26,14 +26,14 @@ _I’m fortunate to work with a brilliant and passionate team driving real-world
 - Xin Xin (RBM 2025)
 - Ziyu Liang (RBM 2025)
 - Yuwei Li (RBM 2025)
+- Xinkai Wei (RBM 2026)
 
 **Interns & RAs**
 
+- Yingheng Chang (Dec. 2026)
 - Zhiyu Ding (Sept. 2026)
-- Benxiang Xiao (Sept. 2026)
 - Yuanxin Chen (Aug. 2026)
 - Xianyi Yuan (Jul. 2026)
-- Xudong Wang (Jun. 2026)
 - Jingjing Lai (Apr. 2026)
 - Pu Zhang (Apr. 2025)
 
@@ -41,6 +41,7 @@ _I’m fortunate to work with a brilliant and passionate team driving real-world
 
 **Past Members**
 
+- Xudong Wang (RA at SusComLab, Jun. 2026-Aug. 2026, ➡️ Kuaishou-KuaiStar Plan)
 - Kaiyuan Zhai (Intern at SusComLab, Jun. 2025-Jun. 2026, ➡️ PhD at UAlberta)
 - Zhehao Zhang (RA at SusComLab, Apr. 2025-Jun. 2026, ➡️ MSc at NTU)
 - Mengqi Yin (Intern at SusComLab, Dec. 2025-Mar. 2026, ➡️ GMI Cloud)

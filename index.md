@@ -46,7 +46,7 @@ We are also interested in developing AI-aided solutions for power monitoring, mo
 ### <img src="../img/news.png" height="40px" alt="" aria-hidden="true"> News
 
 <ul style="margin-top: 10px; padding-left: 40px;">
-  <li>Oct. 2026: <strong>WattOS</strong> got accepted to SoCC'26. Congratulations to Pu! 🎉</li>
+  <li>Dec. 2026: Our work on Congratulations to transferable room-level building load forecasting got accepted to <strong>Energy and AI</strong> (IF: 9.7). Congratulations to Jiacheng! 🎉</li>
   <li>Oct. 2026: <strong>Meta-FAN</strong> got accepted to Energy (IF: 10.1). Congratulations to Zhehao! 🎉</li>
   <li>Oct. 2026: Our extended work on <strong>LLM4NILM</strong> got accepted to ACM TOSN. Congratulations to Junyu! 🎉</li>
   <li>Sept. 2026: Our work on <strong>power demand reshaping of edge DCs</strong> got accepted to IEEE TMC. Congratulations to Dongyu! 🎉</li>

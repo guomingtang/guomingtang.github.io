@@ -54,6 +54,9 @@ _ACM International Conference on Future Energy Systems (e-Energy), Banff, Canada
 
 > Journals
 
+- **Transferable Room-Level Building Load Forecasting across Hotel Parks using Time-Conditioned Gated Long Short-Term Memory** \\
+Chunyang Zuo, Jiacheng Cui, Ji Bian, Zhangyu Huang, Shilin Zhang, Guoming Tang* \\
+_Accepted to Energy and AI (IF: 9.7), Dec. 2026._
 - **Meta-FAN: Building Energy Forecasting via Few-Shot Feature-Wise Adaptation** \\
 Zhehao Zhang, Jiacheng Cui, Gengjie Huang, Ji Bian, Chunyang Zuo, Guoming Tang* \\
 _Accepted to Energy (IF: 10.1). Oct. 2026._
